@@ -6,9 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "reset-store": "node -e \"const fs=require('fs'),path=require('path');fs.mkdirSync('data',{recursive:true});fs.writeFileSync(path.join('data','store.json'),JSON.stringify({members:[],isAssigned:false},null,2)+'\\n');console.log('Reset data/store.json');\""
   },
   "dependencies": {
+    "lucide-react": "^1.96.0",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
